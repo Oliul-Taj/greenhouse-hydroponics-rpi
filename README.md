@@ -14,6 +14,8 @@ Built in May 2021.
 ## Files
 - `src/greenhouse_logger.py`: the logger. It is a single script that grew in stages (DHT22 first, then EC, pH and DS18B20), so the sections are run one after another rather than as a clean package.
 - `docs/GreenHouse.drawio`: wiring and system diagram source.
+- `docs/AutoHydro-parts-list.pdf`: parts list with links to the sensors, pumps and relay board.
+- `scripts/initialize.sh`: installs pip and the Adafruit_DHT library on the Raspberry Pi.
 
 ## Running it
 ```bash
