@@ -1,0 +1,2 @@
+# Adafruit_DHT only works on a Raspberry Pi with the sensor connected.
+Adafruit_DHT>=1.4.0

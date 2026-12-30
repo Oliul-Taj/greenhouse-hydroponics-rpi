@@ -5,11 +5,14 @@ import Adafruit_DHT
 DHT_SENSOR = Adafruit_DHT.DHT22
 DHT_PIN = 4
 
+# Output file. Defaults to /home/pi/humidity.csv; set GREENHOUSE_CSV to use another path.
+CSV_PATH = os.environ.get('GREENHOUSE_CSV', '/home/pi/humidity.csv')
+
 try:
-    f = open('/home/pi/humidity.csv', 'a+')
-    if os.stat('/home/pi/humidity.csv').st_size == 0:
+    f = open(CSV_PATH, 'a+')
+    if os.stat(CSV_PATH).st_size == 0:
             f.write('Date,Time,Temperature,Humidity\r\n')
-except:
+except OSError:
     pass
 
 while True:
