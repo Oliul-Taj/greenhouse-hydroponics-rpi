@@ -12,6 +12,12 @@ Built in May 2021.
   <img src="images/greenhouse-diagram.png" width="760" alt="Hydroponic greenhouse system diagram">
 </p>
 
+## Status and comparison
+
+- **Status:** Working Raspberry Pi CSV data-logging prototype; not deployed as a public web service.
+- **Collaboration:** Collaboration is invited — open an issue or pull request, or reach out via my [GitHub profile](https://github.com/Oliul-Taj).
+- **Comparison:** Compared to full-stack environmental platforms like [Mycodo](https://github.com/kizniche/Mycodo) or automated gantry systems like [FarmBot](https://github.com/FarmBot/Farmbot-Web-App), this project is a lightweight Python logger (`src/greenhouse_logger.py`) that writes air temperature/humidity, water temperature, pH, and EC directly to local CSV files with minimal setup overhead.
+
 ## Sensors
 | Sensor | Measurement | Interface / notes |
 |---|---|---|
